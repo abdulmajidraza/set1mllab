@@ -1,0 +1,11 @@
+random_state: 42
+test_size: 0.2
+raw_data_path: data/heart.csv
+cleaned_data_path: data/heart_cleaned.csv
+model_path: models/logreg_model.pkl
+experiment_name: Heart_Disease_LogReg
+registered_model_name: HeartDiseaseClassifier
+top_k_features: 8
+param_grid:
+  clf__C: [0.1, 1.0, 10.0]
+  clf__solver: ["liblinear", "lbfgs"]

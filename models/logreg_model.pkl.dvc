@@ -1,0 +1,5 @@
+outs:
+- md5: aedd7d4ba8af6caf5cacdf4623523de7
+  size: 5651
+  hash: md5
+  path: logreg_model.pkl
