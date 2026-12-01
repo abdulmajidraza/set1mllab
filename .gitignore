@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+dvc_remote/
+mlflow.db
+mlruns/
+data/*.csv
+models/*.pkl
+*.txt
